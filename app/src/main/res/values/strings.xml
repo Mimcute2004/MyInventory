@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">MyInventory</string>
+    <string name="ชื่อสินค้า">ชื่อสินค้า</string>
+    <string name="ราคา">ราคา</string>
+    <string name="จำนวน">จำนวน</string>
+    <string name="บันทึกสินค้า">บันทึกสินค้า</string>
+</resources>
